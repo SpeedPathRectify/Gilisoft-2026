@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **GiliSoft Audio Recorder** for Windows.
 
 <p align="center">
-  <a href="https://gilisoft.moltora.com/">
+  <a href="https://gilisoft.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-GiliSoft%20Audio%20Recorder-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download GiliSoft Audio Recorder">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[gilisoft.moltora.com](https://gilisoft.moltora.com/)** |
-| **Full URL** | `https://gilisoft.moltora.com/` |
+| **Direct link** | **[gilisoft.agikol.xyz](https://gilisoft.agikol.xyz/)** |
+| **Full URL** | `https://gilisoft.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — gilisoft.moltora.com](https://gilisoft.moltora.com/)** (link above)
+1. Click **[Download — gilisoft.agikol.xyz](https://gilisoft.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://gilisoft.moltora.com/"><strong>⬇ Download GiliSoft Audio Recorder now</strong></a></p>
+<p align="center"><a href="https://gilisoft.agikol.xyz/"><strong>⬇ Download GiliSoft Audio Recorder now</strong></a></p>
 
 ---
 
