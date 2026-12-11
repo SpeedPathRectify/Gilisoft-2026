@@ -13,32 +13,21 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **GiliSoft Audio Recorder** for Windows.
-
-<p align="center">
-  <a href="https://gilisoft.agikol.xyz/">
-    <img src="https://img.shields.io/badge/Download-GiliSoft%20Audio%20Recorder-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download GiliSoft Audio Recorder">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Gilisoft** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[gilisoft.agikol.xyz](https://gilisoft.agikol.xyz/)** |
-| **Full URL** | `https://gilisoft.agikol.xyz/` |
+| **Direct link** | **[Download](https://gilisoft.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — gilisoft.agikol.xyz](https://gilisoft.agikol.xyz/)** (link above)
+1. Open **[Install](https://gilisoft.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://gilisoft.agikol.xyz/"><strong>⬇ Download GiliSoft Audio Recorder now</strong></a></p>
-
----
 
 ## About GiliSoft Audio Recorder
 
